@@ -1,0 +1,37 @@
+{
+  "name": "GymDiet Tracker",
+  "short_name": "GymDiet",
+  "description": "Track your workouts and diet in one place",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#0a0a0f",
+  "theme_color": "#c8f04a",
+  "orientation": "portrait-primary",
+  "icons": [
+    {
+      "src": "icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ],
+  "categories": ["health", "fitness"],
+  "shortcuts": [
+    {
+      "name": "Log Workout",
+      "url": "./index.html#workout",
+      "description": "Quick add workout"
+    },
+    {
+      "name": "Log Meal",
+      "url": "./index.html#diet",
+      "description": "Quick add meal"
+    }
+  ]
+}
